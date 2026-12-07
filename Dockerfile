@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM tailscale/tailscale:v1.104.1@sha256:87c55d6be56ad85b3d8bceca5f87f73de288c609131460dd1be1874c250cc41d
+FROM tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
 
 # Support service-based startup as well as Docker.
 RUN apk add --no-cache openrc python3 tini && \
